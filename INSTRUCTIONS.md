@@ -150,7 +150,7 @@ of situations with different numbers. Passing by hard-coding the numbers will fa
 | **Lab 1, rest** | Your role's TODOs. **Checkpoint (graded):** at the end of the lab your instructor plugs your `team_tools/` into the game on the projector. |
 | **Between labs** | Your instructor runs the AI on your tools and shares the transcript; fill in `TEAM.md`. |
 | **Lab 2, first part** | Fix what confused the AI; improve docstrings and annotations. |
-| **Lab 2, end** | **Final run:** the AI plays the hidden level with your tools. |
+| **Lab 2, end** | **Final run:** the AI plays the three hidden levels with your tools. |
 
 ## 7. Handing in
 
