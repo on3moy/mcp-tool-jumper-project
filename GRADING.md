@@ -6,7 +6,7 @@ scales it: **your points = score / 100 x the project's total** (for example 80/1
 
 | Part | Points | How it is measured |
 |---|---|---|
-| **Agent performance** | **35** | The class AI (Qwen) plays the **hidden level** with your tools, **3 times**. Each run gets a score out of 100; your points are 35 x the **middle (median)** score / 100. |
+| **Agent performance** | **35** | The class AI (Qwen) plays each of the **three hidden levels** (Levels 1, 2 and 3) with your tools, **3 times each**. Each run gets a score out of 100. Each level's **middle (median)** score is taken, and your points are 35 x the **average of the three medians** / 100. |
 | **Tool correctness** | **25** | **Hidden checks**: the same kinds of situations as `python check_tools.py`, with different numbers. Per role: Scout 7, Pilot 7, Jumper 7, Coach 4 (team of 3: Scout 9, Pilot 8, Jumper 8). |
 | **Tool design** | **15** | Read by your instructor (helped by an automatic report): descriptions written for the AI, annotated inputs, short factual answers, helpful refusals and error messages. |
 | **Python quality** | **10** | Descriptive names, Robot constants instead of magic numbers, functions that do one thing, the `Notebook` class, `try/except RobotError`. |
@@ -26,8 +26,17 @@ Each run is scored by the game itself, never from what your tools say:
    (kept between 0 and 100)
 ```
 
-So: clear stages, avoid deaths, never crash, and do not waste energy on useless calls.
-The hidden level has a stage that runs **right-to-left**, and may contain terrain you have not
+Your agent performance points are:
+
+```
+35 x (median on Level 1 + median on Level 2 + median on Level 3) / 3 / 100
+```
+
+For example, medians of 90, 75 and 60 average 75, which gives 26.25 points.
+
+So: clear stages, avoid deaths, never crash, and do not waste energy on useless calls. Every
+level counts the same, so a level your tools cannot finish costs as much as any other.
+The hidden levels have stages that run **right-to-left**, and may contain terrain you have not
 met in practice. Tools that compute from the sensors handle it; tools with copied numbers do not.
 
 ## 2. Tool correctness (25)
