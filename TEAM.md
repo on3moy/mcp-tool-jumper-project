@@ -2,7 +2,9 @@
 
 ## Who we are
 
-| Name | Role (file) | Rotating duty this lab |
+Write every member's full name as it appears on Canvas. Each member's grade is given by these names.
+
+| Full name (first and last) | Role (file) | Rotating duty this lab |
 |---|---|---|
 |  | Scout (`tools_scout.py`) |  |
 |  | Pilot (`tools_pilot.py`) |  |
